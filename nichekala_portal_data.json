@@ -1,0 +1,2245 @@
+{
+  "users": {
+    "cofounder@nichekala.com": {
+      "email": "cofounder@nichekala.com",
+      "password": "demo123",
+      "role": "COFOUNDER",
+      "name": "Nikhil Rodrigo"
+    },
+    "team@nichekala.com": {
+      "email": "team@nichekala.com",
+      "password": "demo123",
+      "role": "TEAM",
+      "name": "Priya (Team)"
+    },
+    "client@nichekala.com": {
+      "email": "client@nichekala.com",
+      "password": "demo123",
+      "role": "CLIENT",
+      "name": "Mr. Client"
+    }
+  },
+  "projects": {
+    "7ea3cb53-e018-4642-9923-1e0057fa2b03": {
+      "id": "7ea3cb53-e018-4642-9923-1e0057fa2b03",
+      "name": "Anna Nagar Pocket Home",
+      "code": "ANP-001",
+      "created_by": "cofounder@nichekala.com",
+      "created_at": "2025-09-03 20:04",
+      "stages": {},
+      "tasks": {},
+      "invoices": []
+    },
+    "4efccd7a-9b2b-4e82-819e-1be98012873f": {
+      "id": "4efccd7a-9b2b-4e82-819e-1be98012873f",
+      "name": "Anna Nagar Pocket Home",
+      "code": "ANP-001",
+      "created_by": "cofounder@nichekala.com",
+      "created_at": "2025-09-03 23:21",
+      "stages": {},
+      "tasks": {},
+      "invoices": []
+    },
+    "928f3b84-cab6-4764-9f99-b808048dcf45": {
+      "id": "928f3b84-cab6-4764-9f99-b808048dcf45",
+      "name": "Anna Nagar Pocket Home",
+      "code": "ANP-001",
+      "created_by": "cofounder@nichekala.com",
+      "created_at": "2025-09-03 23:23",
+      "stages": {},
+      "tasks": {},
+      "invoices": []
+    },
+    "4b6273fa-9a98-467a-ae3e-ed8655027f2d": {
+      "id": "4b6273fa-9a98-467a-ae3e-ed8655027f2d",
+      "name": "Anna Nagar Pocket Home",
+      "code": "ANP-001",
+      "created_by": "cofounder@nichekala.com",
+      "created_at": "2025-09-03 23:27",
+      "stages": {
+        "c6769eba-adcc-44a7-96e0-51c883b141ea": {
+          "id": "c6769eba-adcc-44a7-96e0-51c883b141ea",
+          "name": "Stage Name",
+          "lead_email": "lead@example.com",
+          "created_at": "2025-09-04 00:29"
+        }
+      },
+      "tasks": {},
+      "invoices": []
+    },
+    "cabb5bb3-3c26-4725-8393-b383ae4cdd89": {
+      "id": "cabb5bb3-3c26-4725-8393-b383ae4cdd89",
+      "name": "Anna Nagar Pocket Home",
+      "code": "ANP-001",
+      "created_by": "cofounder@nichekala.com",
+      "created_at": "2025-09-03 23:56",
+      "stages": {},
+      "tasks": {},
+      "invoices": []
+    },
+    "39b463cb-e2a3-4148-83c9-82768478941c": {
+      "id": "39b463cb-e2a3-4148-83c9-82768478941c",
+      "name": "Anna Nagar Pocket Home",
+      "code": "ANP-001",
+      "created_by": "cofounder@nichekala.com",
+      "created_at": "2025-09-04 00:13",
+      "stages": {},
+      "tasks": {},
+      "invoices": []
+    },
+    "38229180-3721-40c1-8822-b4352c3c1320": {
+      "id": "38229180-3721-40c1-8822-b4352c3c1320",
+      "name": "Anna Nagar Pocket Home",
+      "code": "ANP-001",
+      "created_by": "cofounder@nichekala.com",
+      "created_at": "2025-09-04 00:44",
+      "stages": {
+        "d0fab32b-cced-4ad6-94e4-98faf7d7c266": {
+          "id": "d0fab32b-cced-4ad6-94e4-98faf7d7c266",
+          "name": "Kickoff",
+          "created_at": "2025-09-04 00:44",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "32f3af3e-9efb-4f93-8699-2014e49bbb1e": {
+          "id": "32f3af3e-9efb-4f93-8699-2014e49bbb1e",
+          "name": "Concept Stage",
+          "created_at": "2025-09-04 00:44",
+          "lead_email": "team@nichekala.com"
+        },
+        "f7d947da-0239-40f1-9383-21aec0f98071": {
+          "id": "f7d947da-0239-40f1-9383-21aec0f98071",
+          "name": "Approval Stage",
+          "created_at": "2025-09-04 00:44",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "0f99100c-2e80-4b6b-8273-4199e7cb3030": {
+          "id": "0f99100c-2e80-4b6b-8273-4199e7cb3030",
+          "name": "Anna Nagar Pocket Home – Updated",
+          "created_at": "2025-09-04 00:44",
+          "lead_email": "team@nichekala.com"
+        },
+        "64b8b2f0-6bdd-4903-a25b-a023484f6cd9": {
+          "id": "64b8b2f0-6bdd-4903-a25b-a023484f6cd9",
+          "name": "Interior Execution Stage",
+          "created_at": "2025-09-04 00:44",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "a8a607bc-cc60-4c9c-9b8f-b95442035a0e": {
+          "id": "a8a607bc-cc60-4c9c-9b8f-b95442035a0e",
+          "name": "Project Handover Stage",
+          "created_at": "2025-09-04 00:44",
+          "lead_email": "cofounder@nichekala.com"
+        }
+      },
+      "tasks": {
+        "b169af42-d9c7-40ca-96ce-0ab0019409ef": {
+          "id": "b169af42-d9c7-40ca-96ce-0ab0019409ef",
+          "stage_id": "d0fab32b-cced-4ad6-94e4-98faf7d7c266",
+          "name": "Client meeting",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "7d17e759-f823-47a3-8bf1-f403de3d75b4": {
+          "id": "7d17e759-f823-47a3-8bf1-f403de3d75b4",
+          "stage_id": "d0fab32b-cced-4ad6-94e4-98faf7d7c266",
+          "name": "Site visit (with client)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "f4c2de2b-6638-4924-ae6c-6c96ef3d510b": {
+          "id": "f4c2de2b-6638-4924-ae6c-6c96ef3d510b",
+          "stage_id": "d0fab32b-cced-4ad6-94e4-98faf7d7c266",
+          "name": "Site survey (by surveyor, client to arrange)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "d1331b5b-847e-4965-9abc-9ece1b64a9e1": {
+          "id": "d1331b5b-847e-4965-9abc-9ece1b64a9e1",
+          "stage_id": "d0fab32b-cced-4ad6-94e4-98faf7d7c266",
+          "name": "Client questionnaire",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "35ff7394-5661-4a47-a253-c6795ed7e577": {
+          "id": "35ff7394-5661-4a47-a253-c6795ed7e577",
+          "stage_id": "d0fab32b-cced-4ad6-94e4-98faf7d7c266",
+          "name": "Client meeting",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "b64379e4-c283-41fb-9985-faa5c4a7f4d2": {
+          "id": "b64379e4-c283-41fb-9985-faa5c4a7f4d2",
+          "stage_id": "d0fab32b-cced-4ad6-94e4-98faf7d7c266",
+          "name": "Finalizing project brief",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "24371744-f7cc-4c00-9f72-a943265103c4": {
+          "id": "24371744-f7cc-4c00-9f72-a943265103c4",
+          "stage_id": "d0fab32b-cced-4ad6-94e4-98faf7d7c266",
+          "name": "Site analysis (contextual study)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "76bd828b-92b8-460a-969c-2f6cdc5a3486": {
+          "id": "76bd828b-92b8-460a-969c-2f6cdc5a3486",
+          "stage_id": "d0fab32b-cced-4ad6-94e4-98faf7d7c266",
+          "name": "Vaastu zoning of plan",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "1d855100-4f69-4514-b799-e3ad0a21c0ab": {
+          "id": "1d855100-4f69-4514-b799-e3ad0a21c0ab",
+          "stage_id": "d0fab32b-cced-4ad6-94e4-98faf7d7c266",
+          "name": "Spatial zoning (zoning for spaces)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "02cf2bf7-7077-41cd-bbce-54efa3d72d52": {
+          "id": "02cf2bf7-7077-41cd-bbce-54efa3d72d52",
+          "stage_id": "d0fab32b-cced-4ad6-94e4-98faf7d7c266",
+          "name": "Mood board preparation (reference images)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "44015f24-5807-4ea7-bc79-a4d65edda179": {
+          "id": "44015f24-5807-4ea7-bc79-a4d65edda179",
+          "stage_id": "d0fab32b-cced-4ad6-94e4-98faf7d7c266",
+          "name": "Conceptual 3D massing model",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "c31afe67-1956-445e-b532-d46b6a98dac2": {
+          "id": "c31afe67-1956-445e-b532-d46b6a98dac2",
+          "stage_id": "d0fab32b-cced-4ad6-94e4-98faf7d7c266",
+          "name": "Client Presentation – 1 (Concept presentation)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "849da261-d93b-4ac4-9d33-813a29a363ec": {
+          "id": "849da261-d93b-4ac4-9d33-813a29a363ec",
+          "stage_id": "d0fab32b-cced-4ad6-94e4-98faf7d7c266",
+          "name": "Sign-off (Concept Stage closure by client)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "54827219-8913-4ed9-80b8-47891472f26a": {
+          "id": "54827219-8913-4ed9-80b8-47891472f26a",
+          "stage_id": "32f3af3e-9efb-4f93-8699-2014e49bbb1e",
+          "name": "Design iterations / brainstorming of ideas",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "fdc01488-694b-4512-8b8e-9a1ffcc81d10": {
+          "id": "fdc01488-694b-4512-8b8e-9a1ffcc81d10",
+          "stage_id": "32f3af3e-9efb-4f93-8699-2014e49bbb1e",
+          "name": "Furniture layout",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "ffc847ae-3b08-4bd9-baeb-a8467be44b84": {
+          "id": "ffc847ae-3b08-4bd9-baeb-a8467be44b84",
+          "stage_id": "32f3af3e-9efb-4f93-8699-2014e49bbb1e",
+          "name": "Floor plans",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "d488b101-1d85-4c97-bf27-83b5c88393fa": {
+          "id": "d488b101-1d85-4c97-bf27-83b5c88393fa",
+          "stage_id": "32f3af3e-9efb-4f93-8699-2014e49bbb1e",
+          "name": "3D views",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "0d3d91ec-0638-4e19-9980-d15bc5556937": {
+          "id": "0d3d91ec-0638-4e19-9980-d15bc5556937",
+          "stage_id": "32f3af3e-9efb-4f93-8699-2014e49bbb1e",
+          "name": "Physical model study",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "b9c09315-1d06-4a21-bd79-f0bec4da4aec": {
+          "id": "b9c09315-1d06-4a21-bd79-f0bec4da4aec",
+          "stage_id": "32f3af3e-9efb-4f93-8699-2014e49bbb1e",
+          "name": "Vaastu compliance check (final)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "0e6429fc-18ed-4799-a294-e9f65c80094f": {
+          "id": "0e6429fc-18ed-4799-a294-e9f65c80094f",
+          "stage_id": "32f3af3e-9efb-4f93-8699-2014e49bbb1e",
+          "name": "Daylight analysis (natural lighting study)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "0299bd1f-ae4c-4b98-9acd-27161b083cd1": {
+          "id": "0299bd1f-ae4c-4b98-9acd-27161b083cd1",
+          "stage_id": "32f3af3e-9efb-4f93-8699-2014e49bbb1e",
+          "name": "Circulation diagram (space usage)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "168db6eb-b694-40dd-ab56-e2a12271d1ab": {
+          "id": "168db6eb-b694-40dd-ab56-e2a12271d1ab",
+          "stage_id": "32f3af3e-9efb-4f93-8699-2014e49bbb1e",
+          "name": "Client Presentation – 2 (Prelim design presentation)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "678444d2-61b0-4bea-a6ba-7f9a2d86c1a7": {
+          "id": "678444d2-61b0-4bea-a6ba-7f9a2d86c1a7",
+          "stage_id": "32f3af3e-9efb-4f93-8699-2014e49bbb1e",
+          "name": "Revisions (by Nichekala)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "cf65ee38-2f32-47aa-9e19-6b8be537dc62": {
+          "id": "cf65ee38-2f32-47aa-9e19-6b8be537dc62",
+          "stage_id": "32f3af3e-9efb-4f93-8699-2014e49bbb1e",
+          "name": "Client Presentation – 3 (Prelim design presentation, updated)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "3cad5321-2a04-4d43-862e-0ac61dc3771f": {
+          "id": "3cad5321-2a04-4d43-862e-0ac61dc3771f",
+          "stage_id": "32f3af3e-9efb-4f93-8699-2014e49bbb1e",
+          "name": "Sign-off (Preliminary Stage closure by client)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "f3a04d7a-62da-4f7f-9b86-da252e32d026": {
+          "id": "f3a04d7a-62da-4f7f-9b86-da252e32d026",
+          "stage_id": "f7d947da-0239-40f1-9383-21aec0f98071",
+          "name": "Send preliminary plan for building permission approval (Nichekala + Client + Approval authority)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "e86cc1da-03a5-43d9-b338-ca6504a8a0e1": {
+          "id": "e86cc1da-03a5-43d9-b338-ca6504a8a0e1",
+          "stage_id": "f7d947da-0239-40f1-9383-21aec0f98071",
+          "name": "Soil test (at site, client responsibility)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "c3054cbd-ce01-468e-bfac-ae7bbec83b11": {
+          "id": "c3054cbd-ce01-468e-bfac-ae7bbec83b11",
+          "stage_id": "f7d947da-0239-40f1-9383-21aec0f98071",
+          "name": "Initial structural drawings (Nichekala + Structural consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "9cf7c1ad-5f59-4a5b-bda1-907415407053": {
+          "id": "9cf7c1ad-5f59-4a5b-bda1-907415407053",
+          "stage_id": "f7d947da-0239-40f1-9383-21aec0f98071",
+          "name": "Initial MEP drawings (Nichekala + MEP consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "205956b5-f066-4d7b-90b4-c9fcf6292874": {
+          "id": "205956b5-f066-4d7b-90b4-c9fcf6292874",
+          "stage_id": "f7d947da-0239-40f1-9383-21aec0f98071",
+          "name": "Initial BOQ discussion (Nichekala + BOQ consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "e5f5ba08-f66b-4973-a0ff-b7db8b455155": {
+          "id": "e5f5ba08-f66b-4973-a0ff-b7db8b455155",
+          "stage_id": "f7d947da-0239-40f1-9383-21aec0f98071",
+          "name": "Preparation of drawing list (Nichekala)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "fce75244-8748-4b26-8a90-bb36a74e3def": {
+          "id": "fce75244-8748-4b26-8a90-bb36a74e3def",
+          "stage_id": "0f99100c-2e80-4b6b-8273-4199e7cb3030",
+          "name": "Architectural working drawings – Set 1",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "ac04e336-5993-40d2-aaae-daead344954a": {
+          "id": "ac04e336-5993-40d2-aaae-daead344954a",
+          "stage_id": "0f99100c-2e80-4b6b-8273-4199e7cb3030",
+          "name": "Structural drawings (Structural consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "5a2f47ba-52bd-48bf-a95f-af2ecc485df9": {
+          "id": "5a2f47ba-52bd-48bf-a95f-af2ecc485df9",
+          "stage_id": "0f99100c-2e80-4b6b-8273-4199e7cb3030",
+          "name": "Architectural working drawings – Set 2",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "cc26ebd1-dbdd-4f00-9b08-d9434df14275": {
+          "id": "cc26ebd1-dbdd-4f00-9b08-d9434df14275",
+          "stage_id": "0f99100c-2e80-4b6b-8273-4199e7cb3030",
+          "name": "MEP drawings set (MEP consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "7ff82942-bfae-4e65-92c9-d01931ea208b": {
+          "id": "7ff82942-bfae-4e65-92c9-d01931ea208b",
+          "stage_id": "0f99100c-2e80-4b6b-8273-4199e7cb3030",
+          "name": "Final Bill of Quantities",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "0655d78a-5c3a-4a1f-9c62-6116ec313135": {
+          "id": "0655d78a-5c3a-4a1f-9c62-6116ec313135",
+          "stage_id": "0f99100c-2e80-4b6b-8273-4199e7cb3030",
+          "name": "Client Presentation – 4 (Drawings handover to contractor)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "17cbaced-d36a-4c8c-a26f-b070cd15b8be": {
+          "id": "17cbaced-d36a-4c8c-a26f-b070cd15b8be",
+          "stage_id": "0f99100c-2e80-4b6b-8273-4199e7cb3030",
+          "name": "Interior 3D views (presentation)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "2ff29ab0-da9c-4f76-a3d2-9fa516072a39": {
+          "id": "2ff29ab0-da9c-4f76-a3d2-9fa516072a39",
+          "stage_id": "0f99100c-2e80-4b6b-8273-4199e7cb3030",
+          "name": "Tile selection (with client)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "bfc66d33-8955-4cea-91cc-178101a57e4e": {
+          "id": "bfc66d33-8955-4cea-91cc-178101a57e4e",
+          "stage_id": "0f99100c-2e80-4b6b-8273-4199e7cb3030",
+          "name": "Material finishes selection",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "4bb0d503-30c8-42a3-8832-7d2aa0309555": {
+          "id": "4bb0d503-30c8-42a3-8832-7d2aa0309555",
+          "stage_id": "0f99100c-2e80-4b6b-8273-4199e7cb3030",
+          "name": "Architectural working drawings – Set 3",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "5bc97e60-b05f-4441-be8a-75727aade443": {
+          "id": "5bc97e60-b05f-4441-be8a-75727aade443",
+          "stage_id": "0f99100c-2e80-4b6b-8273-4199e7cb3030",
+          "name": "Client Presentation – 5",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "40500368-8a05-4a4e-9e14-2233217f6123": {
+          "id": "40500368-8a05-4a4e-9e14-2233217f6123",
+          "stage_id": "0f99100c-2e80-4b6b-8273-4199e7cb3030",
+          "name": "Revisions (by Nichekala)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "e3380ca0-f69b-4fff-83ed-eb5be9a9ad85": {
+          "id": "e3380ca0-f69b-4fff-83ed-eb5be9a9ad85",
+          "stage_id": "0f99100c-2e80-4b6b-8273-4199e7cb3030",
+          "name": "Client Presentation – 6",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "35930c00-5f62-40f0-b6ae-bc588974afb7": {
+          "id": "35930c00-5f62-40f0-b6ae-bc588974afb7",
+          "stage_id": "64b8b2f0-6bdd-4903-a25b-a023484f6cd9",
+          "name": "Cabinetry drawings",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "0468b9e5-33d8-447b-8891-54deb5432091": {
+          "id": "0468b9e5-33d8-447b-8891-54deb5432091",
+          "stage_id": "64b8b2f0-6bdd-4903-a25b-a023484f6cd9",
+          "name": "False ceiling drawings",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "d1c2ef1f-fbd0-442f-b87f-416dd8ed794c": {
+          "id": "d1c2ef1f-fbd0-442f-b87f-416dd8ed794c",
+          "stage_id": "64b8b2f0-6bdd-4903-a25b-a023484f6cd9",
+          "name": "Product/artefacts selection",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "4851164b-d8d4-418c-bb8d-d9990e3a58c7": {
+          "id": "4851164b-d8d4-418c-bb8d-d9990e3a58c7",
+          "stage_id": "64b8b2f0-6bdd-4903-a25b-a023484f6cd9",
+          "name": "Furniture selection",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "97e2146e-27c6-4f4c-9d4f-dac67631f8a4": {
+          "id": "97e2146e-27c6-4f4c-9d4f-dac67631f8a4",
+          "stage_id": "64b8b2f0-6bdd-4903-a25b-a023484f6cd9",
+          "name": "Lighting layout drawings",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "c7c57202-a6c6-496d-ae3a-4e8e229f7cfd": {
+          "id": "c7c57202-a6c6-496d-ae3a-4e8e229f7cfd",
+          "stage_id": "64b8b2f0-6bdd-4903-a25b-a023484f6cd9",
+          "name": "Interior BOQ (final)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "9c36b942-8a10-42d0-a861-afe38dbb1523": {
+          "id": "9c36b942-8a10-42d0-a861-afe38dbb1523",
+          "stage_id": "64b8b2f0-6bdd-4903-a25b-a023484f6cd9",
+          "name": "Client Presentation – 7 (Interior drawings handover to contractor)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "eb1cc91f-f438-47d7-a531-04da80b78807": {
+          "id": "eb1cc91f-f438-47d7-a531-04da80b78807",
+          "stage_id": "64b8b2f0-6bdd-4903-a25b-a023484f6cd9",
+          "name": "Site inspections (timely, by Nichekala + contractor)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "584f2638-a31c-4370-91da-fcd8c44cadc6": {
+          "id": "584f2638-a31c-4370-91da-fcd8c44cadc6",
+          "stage_id": "a8a607bc-cc60-4c9c-9b8f-b95442035a0e",
+          "name": "Project documentation (final set)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        },
+        "c4550b09-7183-4141-97c2-3e690b5bce32": {
+          "id": "c4550b09-7183-4141-97c2-3e690b5bce32",
+          "stage_id": "a8a607bc-cc60-4c9c-9b8f-b95442035a0e",
+          "name": "Project booklet handover (to client)",
+          "status": "pending",
+          "created_at": "2025-09-04 00:44"
+        }
+      },
+      "invoices": []
+    },
+    "7ede02c3-ce00-4824-b182-1b6ef7620016": {
+      "id": "7ede02c3-ce00-4824-b182-1b6ef7620016",
+      "name": "Anna Nagar Pocket Home",
+      "code": "ANP-001",
+      "created_by": "cofounder@nichekala.com",
+      "created_at": "2025-09-04 01:45",
+      "stages": {
+        "e47b2a4f-6595-41b0-b9a0-1c01d00e6cc4": {
+          "id": "e47b2a4f-6595-41b0-b9a0-1c01d00e6cc4",
+          "name": "Kickoff",
+          "created_at": "2025-09-04 01:45",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "f9fb7f65-5c75-4f3e-afd6-1c7e0e6f86ed": {
+          "id": "f9fb7f65-5c75-4f3e-afd6-1c7e0e6f86ed",
+          "name": "Concept Stage",
+          "created_at": "2025-09-04 01:45",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "05cf0870-61d5-495d-96f9-65982d37f53e": {
+          "id": "05cf0870-61d5-495d-96f9-65982d37f53e",
+          "name": "Approval Stage",
+          "created_at": "2025-09-04 01:45",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "2992dfba-e367-4eff-ac62-3a33c1b382e3": {
+          "id": "2992dfba-e367-4eff-ac62-3a33c1b382e3",
+          "name": "Construction Stage (Working Drawings & Site Start)",
+          "created_at": "2025-09-04 01:45",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "be8ca027-8cf6-4932-8c94-a4926cf95793": {
+          "id": "be8ca027-8cf6-4932-8c94-a4926cf95793",
+          "name": "Interior Execution Stage",
+          "created_at": "2025-09-04 01:45",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "6dfe5412-0a4d-4a00-bc7d-1a17a98b1b98": {
+          "id": "6dfe5412-0a4d-4a00-bc7d-1a17a98b1b98",
+          "name": "Project Handover Stage",
+          "created_at": "2025-09-04 01:45",
+          "lead_email": "cofounder@nichekala.com"
+        }
+      },
+      "tasks": {
+        "8b32ec21-feee-4e72-99d8-40c725d3f5a5": {
+          "id": "8b32ec21-feee-4e72-99d8-40c725d3f5a5",
+          "stage_id": "e47b2a4f-6595-41b0-b9a0-1c01d00e6cc4",
+          "name": "Client meeting",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "12085a1d-b65c-41d7-9c8a-5c680b16760a": {
+          "id": "12085a1d-b65c-41d7-9c8a-5c680b16760a",
+          "stage_id": "e47b2a4f-6595-41b0-b9a0-1c01d00e6cc4",
+          "name": "Site visit (with client)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "ff456e5c-40bd-4f7d-8118-3c662af57ada": {
+          "id": "ff456e5c-40bd-4f7d-8118-3c662af57ada",
+          "stage_id": "e47b2a4f-6595-41b0-b9a0-1c01d00e6cc4",
+          "name": "Site survey (by surveyor, client to arrange)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "64c6cb0e-563f-4dcb-b6db-b4acd01132ef": {
+          "id": "64c6cb0e-563f-4dcb-b6db-b4acd01132ef",
+          "stage_id": "e47b2a4f-6595-41b0-b9a0-1c01d00e6cc4",
+          "name": "Client questionnaire",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "be086dba-f545-49eb-9c05-42e5a57e2c99": {
+          "id": "be086dba-f545-49eb-9c05-42e5a57e2c99",
+          "stage_id": "e47b2a4f-6595-41b0-b9a0-1c01d00e6cc4",
+          "name": "Client meeting",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "82d7d60a-a19c-4c38-a468-dcff105caba6": {
+          "id": "82d7d60a-a19c-4c38-a468-dcff105caba6",
+          "stage_id": "e47b2a4f-6595-41b0-b9a0-1c01d00e6cc4",
+          "name": "Finalizing project brief",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "d06fad1d-c1fc-4676-9f5f-445e5d7b1da5": {
+          "id": "d06fad1d-c1fc-4676-9f5f-445e5d7b1da5",
+          "stage_id": "e47b2a4f-6595-41b0-b9a0-1c01d00e6cc4",
+          "name": "Site analysis (contextual study)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "da1db74a-9b43-4c84-ad40-fffec79fd36c": {
+          "id": "da1db74a-9b43-4c84-ad40-fffec79fd36c",
+          "stage_id": "e47b2a4f-6595-41b0-b9a0-1c01d00e6cc4",
+          "name": "Vaastu zoning of plan",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "31664dfc-18e2-484c-89ce-56ca359173f6": {
+          "id": "31664dfc-18e2-484c-89ce-56ca359173f6",
+          "stage_id": "e47b2a4f-6595-41b0-b9a0-1c01d00e6cc4",
+          "name": "Spatial zoning (zoning for spaces)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "fdb04ec7-f1d9-41d3-92f0-7b83c339c75e": {
+          "id": "fdb04ec7-f1d9-41d3-92f0-7b83c339c75e",
+          "stage_id": "e47b2a4f-6595-41b0-b9a0-1c01d00e6cc4",
+          "name": "Mood board preparation (reference images)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "6362e1db-47cf-4538-b0b6-e70e181065e9": {
+          "id": "6362e1db-47cf-4538-b0b6-e70e181065e9",
+          "stage_id": "e47b2a4f-6595-41b0-b9a0-1c01d00e6cc4",
+          "name": "Conceptual 3D massing model",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "176031c3-9d45-4529-96e2-387a112c696b": {
+          "id": "176031c3-9d45-4529-96e2-387a112c696b",
+          "stage_id": "e47b2a4f-6595-41b0-b9a0-1c01d00e6cc4",
+          "name": "Client Presentation – 1 (Concept presentation)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "ba3b032a-09a3-4d67-9293-2819bf3b80c4": {
+          "id": "ba3b032a-09a3-4d67-9293-2819bf3b80c4",
+          "stage_id": "e47b2a4f-6595-41b0-b9a0-1c01d00e6cc4",
+          "name": "Sign-off (Concept Stage closure by client)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "15c54da0-3c45-4536-aed9-b5435278e081": {
+          "id": "15c54da0-3c45-4536-aed9-b5435278e081",
+          "stage_id": "f9fb7f65-5c75-4f3e-afd6-1c7e0e6f86ed",
+          "name": "Design iterations / brainstorming of ideas",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "fbf9c7c1-793b-4696-a9a6-9d6eefc569ff": {
+          "id": "fbf9c7c1-793b-4696-a9a6-9d6eefc569ff",
+          "stage_id": "f9fb7f65-5c75-4f3e-afd6-1c7e0e6f86ed",
+          "name": "Furniture layout",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "deca9810-d5fb-488c-81cf-d0f4ac70ea27": {
+          "id": "deca9810-d5fb-488c-81cf-d0f4ac70ea27",
+          "stage_id": "f9fb7f65-5c75-4f3e-afd6-1c7e0e6f86ed",
+          "name": "Floor plans",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "ff6276b0-0f7d-4803-bbce-ccbfa27df983": {
+          "id": "ff6276b0-0f7d-4803-bbce-ccbfa27df983",
+          "stage_id": "f9fb7f65-5c75-4f3e-afd6-1c7e0e6f86ed",
+          "name": "3D views",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "b6629388-c8e0-4acd-b6fe-7c7e3273882d": {
+          "id": "b6629388-c8e0-4acd-b6fe-7c7e3273882d",
+          "stage_id": "f9fb7f65-5c75-4f3e-afd6-1c7e0e6f86ed",
+          "name": "Physical model study",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "9ccd00c5-313e-429d-a32c-982718166b5e": {
+          "id": "9ccd00c5-313e-429d-a32c-982718166b5e",
+          "stage_id": "f9fb7f65-5c75-4f3e-afd6-1c7e0e6f86ed",
+          "name": "Vaastu compliance check (final)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "09a7c9aa-e01d-429a-b969-8600d3209b20": {
+          "id": "09a7c9aa-e01d-429a-b969-8600d3209b20",
+          "stage_id": "f9fb7f65-5c75-4f3e-afd6-1c7e0e6f86ed",
+          "name": "Daylight analysis (natural lighting study)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "0bfee411-969b-4fe2-8703-d4ffb96349d5": {
+          "id": "0bfee411-969b-4fe2-8703-d4ffb96349d5",
+          "stage_id": "f9fb7f65-5c75-4f3e-afd6-1c7e0e6f86ed",
+          "name": "Circulation diagram (space usage)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "e0ab408a-813a-474e-96a8-f8d6db45f75b": {
+          "id": "e0ab408a-813a-474e-96a8-f8d6db45f75b",
+          "stage_id": "f9fb7f65-5c75-4f3e-afd6-1c7e0e6f86ed",
+          "name": "Client Presentation – 2 (Prelim design presentation)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "b7e39363-9284-4dfc-9592-28f6b96c4a3c": {
+          "id": "b7e39363-9284-4dfc-9592-28f6b96c4a3c",
+          "stage_id": "f9fb7f65-5c75-4f3e-afd6-1c7e0e6f86ed",
+          "name": "Revisions (by Nichekala)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "028f950a-65aa-4b7c-a2f1-dce1d0be81f9": {
+          "id": "028f950a-65aa-4b7c-a2f1-dce1d0be81f9",
+          "stage_id": "f9fb7f65-5c75-4f3e-afd6-1c7e0e6f86ed",
+          "name": "Client Presentation – 3 (Prelim design presentation, updated)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "35470b3d-fcdb-4f03-91bc-6b2553f35bf6": {
+          "id": "35470b3d-fcdb-4f03-91bc-6b2553f35bf6",
+          "stage_id": "f9fb7f65-5c75-4f3e-afd6-1c7e0e6f86ed",
+          "name": "Sign-off (Preliminary Stage closure by client)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "f528a153-91c4-46a0-b30a-4a7d9b6615cd": {
+          "id": "f528a153-91c4-46a0-b30a-4a7d9b6615cd",
+          "stage_id": "05cf0870-61d5-495d-96f9-65982d37f53e",
+          "name": "Send preliminary plan for building permission approval (Nichekala + Client + Approval authority)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "b5eb369b-56db-471c-92e0-2164571e8d69": {
+          "id": "b5eb369b-56db-471c-92e0-2164571e8d69",
+          "stage_id": "05cf0870-61d5-495d-96f9-65982d37f53e",
+          "name": "Soil test (at site, client responsibility)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "a6493dc1-d583-45fe-861a-67051e4224e7": {
+          "id": "a6493dc1-d583-45fe-861a-67051e4224e7",
+          "stage_id": "05cf0870-61d5-495d-96f9-65982d37f53e",
+          "name": "Initial structural drawings (Nichekala + Structural consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "4b54f047-196a-4273-b103-ef6caaa4f0e9": {
+          "id": "4b54f047-196a-4273-b103-ef6caaa4f0e9",
+          "stage_id": "05cf0870-61d5-495d-96f9-65982d37f53e",
+          "name": "Initial MEP drawings (Nichekala + MEP consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "084158ce-c4b0-4ae8-99aa-e572154e0ec6": {
+          "id": "084158ce-c4b0-4ae8-99aa-e572154e0ec6",
+          "stage_id": "05cf0870-61d5-495d-96f9-65982d37f53e",
+          "name": "Initial BOQ discussion (Nichekala + BOQ consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "2645ad5d-4a1f-4c0c-88d2-2c815d433f70": {
+          "id": "2645ad5d-4a1f-4c0c-88d2-2c815d433f70",
+          "stage_id": "05cf0870-61d5-495d-96f9-65982d37f53e",
+          "name": "Preparation of drawing list (Nichekala)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "1eb9ab80-16be-457c-9f9c-838347d54266": {
+          "id": "1eb9ab80-16be-457c-9f9c-838347d54266",
+          "stage_id": "2992dfba-e367-4eff-ac62-3a33c1b382e3",
+          "name": "Architectural working drawings – Set 1",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "aef38cd2-8c46-444b-a6c2-42c4822cdd94": {
+          "id": "aef38cd2-8c46-444b-a6c2-42c4822cdd94",
+          "stage_id": "2992dfba-e367-4eff-ac62-3a33c1b382e3",
+          "name": "Structural drawings (Structural consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "d9c832d8-9cae-4408-9de3-f8998b2781d7": {
+          "id": "d9c832d8-9cae-4408-9de3-f8998b2781d7",
+          "stage_id": "2992dfba-e367-4eff-ac62-3a33c1b382e3",
+          "name": "Architectural working drawings – Set 2",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "3a331298-1f4e-4132-bff5-a71c61dca714": {
+          "id": "3a331298-1f4e-4132-bff5-a71c61dca714",
+          "stage_id": "2992dfba-e367-4eff-ac62-3a33c1b382e3",
+          "name": "MEP drawings set (MEP consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "9bd8d710-44d7-45f3-9a12-5e6152d1f1bf": {
+          "id": "9bd8d710-44d7-45f3-9a12-5e6152d1f1bf",
+          "stage_id": "2992dfba-e367-4eff-ac62-3a33c1b382e3",
+          "name": "Final Bill of Quantities",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "947eb562-89b0-4845-86b8-5dd9a4f3c258": {
+          "id": "947eb562-89b0-4845-86b8-5dd9a4f3c258",
+          "stage_id": "2992dfba-e367-4eff-ac62-3a33c1b382e3",
+          "name": "Client Presentation – 4 (Drawings handover to contractor)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "f6c96611-e2f3-4ef7-8642-9073e0060f08": {
+          "id": "f6c96611-e2f3-4ef7-8642-9073e0060f08",
+          "stage_id": "2992dfba-e367-4eff-ac62-3a33c1b382e3",
+          "name": "Interior 3D views (presentation)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "09989c09-98a6-4b55-81db-ed6d43553f41": {
+          "id": "09989c09-98a6-4b55-81db-ed6d43553f41",
+          "stage_id": "2992dfba-e367-4eff-ac62-3a33c1b382e3",
+          "name": "Tile selection (with client)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "4def8b95-bb7a-470d-876b-1dc6ced14ea8": {
+          "id": "4def8b95-bb7a-470d-876b-1dc6ced14ea8",
+          "stage_id": "2992dfba-e367-4eff-ac62-3a33c1b382e3",
+          "name": "Material finishes selection",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "2bff91d3-a67b-4693-8789-b461750d464e": {
+          "id": "2bff91d3-a67b-4693-8789-b461750d464e",
+          "stage_id": "2992dfba-e367-4eff-ac62-3a33c1b382e3",
+          "name": "Architectural working drawings – Set 3",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "021d2c15-6b68-4200-b9df-dbbed8ef6e13": {
+          "id": "021d2c15-6b68-4200-b9df-dbbed8ef6e13",
+          "stage_id": "2992dfba-e367-4eff-ac62-3a33c1b382e3",
+          "name": "Client Presentation – 5",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "4cbb9e8b-d0dd-423d-b28a-f09f30c9c334": {
+          "id": "4cbb9e8b-d0dd-423d-b28a-f09f30c9c334",
+          "stage_id": "2992dfba-e367-4eff-ac62-3a33c1b382e3",
+          "name": "Revisions (by Nichekala)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "b775f623-ed02-4ff0-b271-c0c242d41d6f": {
+          "id": "b775f623-ed02-4ff0-b271-c0c242d41d6f",
+          "stage_id": "2992dfba-e367-4eff-ac62-3a33c1b382e3",
+          "name": "Client Presentation – 6",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "aed8698d-2110-447b-befd-24f2e6e5234b": {
+          "id": "aed8698d-2110-447b-befd-24f2e6e5234b",
+          "stage_id": "be8ca027-8cf6-4932-8c94-a4926cf95793",
+          "name": "Cabinetry drawings",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "47b05a03-ef04-4179-8a00-2ff345c25387": {
+          "id": "47b05a03-ef04-4179-8a00-2ff345c25387",
+          "stage_id": "be8ca027-8cf6-4932-8c94-a4926cf95793",
+          "name": "False ceiling drawings",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "b3b835ee-a29a-4157-9578-403e4a1a11cc": {
+          "id": "b3b835ee-a29a-4157-9578-403e4a1a11cc",
+          "stage_id": "be8ca027-8cf6-4932-8c94-a4926cf95793",
+          "name": "Product/artefacts selection",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "f0bd247e-72f5-4667-a2c9-11803d1424e8": {
+          "id": "f0bd247e-72f5-4667-a2c9-11803d1424e8",
+          "stage_id": "be8ca027-8cf6-4932-8c94-a4926cf95793",
+          "name": "Furniture selection",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "0e1ad582-b397-4de5-8b88-f45979a4fb12": {
+          "id": "0e1ad582-b397-4de5-8b88-f45979a4fb12",
+          "stage_id": "be8ca027-8cf6-4932-8c94-a4926cf95793",
+          "name": "Lighting layout drawings",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "bfcf7619-3710-4b5f-a2ce-7157fca1be59": {
+          "id": "bfcf7619-3710-4b5f-a2ce-7157fca1be59",
+          "stage_id": "be8ca027-8cf6-4932-8c94-a4926cf95793",
+          "name": "Interior BOQ (final)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "5e30786d-26a9-4041-9981-548208703718": {
+          "id": "5e30786d-26a9-4041-9981-548208703718",
+          "stage_id": "be8ca027-8cf6-4932-8c94-a4926cf95793",
+          "name": "Client Presentation – 7 (Interior drawings handover to contractor)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "cb304f0b-39f6-4306-9a1b-f87f63c8d08d": {
+          "id": "cb304f0b-39f6-4306-9a1b-f87f63c8d08d",
+          "stage_id": "be8ca027-8cf6-4932-8c94-a4926cf95793",
+          "name": "Site inspections (timely, by Nichekala + contractor)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "5a51c501-f092-4c8a-93d3-2f3e6fe3acc5": {
+          "id": "5a51c501-f092-4c8a-93d3-2f3e6fe3acc5",
+          "stage_id": "6dfe5412-0a4d-4a00-bc7d-1a17a98b1b98",
+          "name": "Project documentation (final set)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        },
+        "81964be0-df71-4c1c-ad03-004642cbb273": {
+          "id": "81964be0-df71-4c1c-ad03-004642cbb273",
+          "stage_id": "6dfe5412-0a4d-4a00-bc7d-1a17a98b1b98",
+          "name": "Project booklet handover (to client)",
+          "status": "pending",
+          "created_at": "2025-09-04 01:45"
+        }
+      },
+      "invoices": []
+    },
+    "7fe99415-1985-48cd-b228-3549638a9b9b": {
+      "id": "7fe99415-1985-48cd-b228-3549638a9b9b",
+      "name": "Anna Nagar Pocket Home",
+      "code": "ANP-001",
+      "created_by": "cofounder@nichekala.com",
+      "created_at": "2025-09-04 02:08",
+      "stages": {
+        "90e18439-509c-47fa-9ac1-d0dab2be9580": {
+          "id": "90e18439-509c-47fa-9ac1-d0dab2be9580",
+          "name": "Kickoff",
+          "created_at": "2025-09-04 02:08",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "2ec53bbd-5c4d-449d-ae3f-413a86a71ebe": {
+          "id": "2ec53bbd-5c4d-449d-ae3f-413a86a71ebe",
+          "name": "Concept Stage",
+          "created_at": "2025-09-04 02:08",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "f3467352-0d57-4ab0-83ae-daaafa1b4dbf": {
+          "id": "f3467352-0d57-4ab0-83ae-daaafa1b4dbf",
+          "name": "Approval Stage",
+          "created_at": "2025-09-04 02:08",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "ce04d1a1-a37b-4d6a-9a55-c30a30413fd7": {
+          "id": "ce04d1a1-a37b-4d6a-9a55-c30a30413fd7",
+          "name": "Construction Stage (Working Drawings & Site Start)",
+          "created_at": "2025-09-04 02:08",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "0093eded-d8d1-4fec-9ec6-9987700515bf": {
+          "id": "0093eded-d8d1-4fec-9ec6-9987700515bf",
+          "name": "Interior Execution Stage",
+          "created_at": "2025-09-04 02:08",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "1364297b-97d5-42ef-ad95-113ac394854d": {
+          "id": "1364297b-97d5-42ef-ad95-113ac394854d",
+          "name": "Project Handover Stage",
+          "created_at": "2025-09-04 02:08",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "b1ed3361-36ba-4ff8-b98f-891d66514824": {
+          "id": "b1ed3361-36ba-4ff8-b98f-891d66514824",
+          "name": "Stage Name",
+          "lead_email": "lead@example.com",
+          "created_at": "2025-09-04 02:28"
+        }
+      },
+      "tasks": {
+        "10062bbf-352c-4d7f-b4cf-97fb049865ea": {
+          "id": "10062bbf-352c-4d7f-b4cf-97fb049865ea",
+          "stage_id": "90e18439-509c-47fa-9ac1-d0dab2be9580",
+          "name": "Client meeting",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "fc387600-028e-40ee-933b-1e94de239cb7": {
+          "id": "fc387600-028e-40ee-933b-1e94de239cb7",
+          "stage_id": "90e18439-509c-47fa-9ac1-d0dab2be9580",
+          "name": "Site visit (with client)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "d724f599-8f4a-46c3-af1e-9e36efdcd8b3": {
+          "id": "d724f599-8f4a-46c3-af1e-9e36efdcd8b3",
+          "stage_id": "90e18439-509c-47fa-9ac1-d0dab2be9580",
+          "name": "Site survey (by surveyor, client to arrange)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "d0b373c5-89c7-476b-bf01-bb41fd0e7603": {
+          "id": "d0b373c5-89c7-476b-bf01-bb41fd0e7603",
+          "stage_id": "90e18439-509c-47fa-9ac1-d0dab2be9580",
+          "name": "Client questionnaire",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "cec9a87d-9a17-4cc6-bf9e-ccbd7b7feaf8": {
+          "id": "cec9a87d-9a17-4cc6-bf9e-ccbd7b7feaf8",
+          "stage_id": "90e18439-509c-47fa-9ac1-d0dab2be9580",
+          "name": "Client meeting",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "ed10222d-f0bc-4e9f-896e-65cef6b94f55": {
+          "id": "ed10222d-f0bc-4e9f-896e-65cef6b94f55",
+          "stage_id": "90e18439-509c-47fa-9ac1-d0dab2be9580",
+          "name": "Finalizing project brief",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "77fd1bbc-554f-44e7-9dec-46bb82d0fd8c": {
+          "id": "77fd1bbc-554f-44e7-9dec-46bb82d0fd8c",
+          "stage_id": "90e18439-509c-47fa-9ac1-d0dab2be9580",
+          "name": "Site analysis (contextual study)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "814cf2e3-1756-4542-bb5d-f0fd27b23a91": {
+          "id": "814cf2e3-1756-4542-bb5d-f0fd27b23a91",
+          "stage_id": "90e18439-509c-47fa-9ac1-d0dab2be9580",
+          "name": "Vaastu zoning of plan",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "d5d331df-f766-44f9-8695-77f268135eae": {
+          "id": "d5d331df-f766-44f9-8695-77f268135eae",
+          "stage_id": "90e18439-509c-47fa-9ac1-d0dab2be9580",
+          "name": "Spatial zoning (zoning for spaces)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "a56753b8-f819-41b5-ab4d-49145745e529": {
+          "id": "a56753b8-f819-41b5-ab4d-49145745e529",
+          "stage_id": "90e18439-509c-47fa-9ac1-d0dab2be9580",
+          "name": "Mood board preparation (reference images)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "8676de9d-2a25-4b24-9ded-b033e8297584": {
+          "id": "8676de9d-2a25-4b24-9ded-b033e8297584",
+          "stage_id": "90e18439-509c-47fa-9ac1-d0dab2be9580",
+          "name": "Conceptual 3D massing model",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "3957ec07-9a4c-469f-ad97-a77cacda22d4": {
+          "id": "3957ec07-9a4c-469f-ad97-a77cacda22d4",
+          "stage_id": "90e18439-509c-47fa-9ac1-d0dab2be9580",
+          "name": "Client Presentation – 1 (Concept presentation)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "747c5c5e-a113-49e0-9896-50bc666f83fb": {
+          "id": "747c5c5e-a113-49e0-9896-50bc666f83fb",
+          "stage_id": "90e18439-509c-47fa-9ac1-d0dab2be9580",
+          "name": "Sign-off (Concept Stage closure by client)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "10f6d61b-e6dd-4f0a-95f3-e7d5b09647ec": {
+          "id": "10f6d61b-e6dd-4f0a-95f3-e7d5b09647ec",
+          "stage_id": "2ec53bbd-5c4d-449d-ae3f-413a86a71ebe",
+          "name": "Design iterations / brainstorming of ideas",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "0b9367f2-e12e-4bdb-b309-ff7359d7c9d7": {
+          "id": "0b9367f2-e12e-4bdb-b309-ff7359d7c9d7",
+          "stage_id": "2ec53bbd-5c4d-449d-ae3f-413a86a71ebe",
+          "name": "Furniture layout",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "9ef1dcfd-c21c-4b5d-842e-f58b315a2545": {
+          "id": "9ef1dcfd-c21c-4b5d-842e-f58b315a2545",
+          "stage_id": "2ec53bbd-5c4d-449d-ae3f-413a86a71ebe",
+          "name": "Floor plans",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "44c0de99-7f4d-41b9-afd4-42243515b7c6": {
+          "id": "44c0de99-7f4d-41b9-afd4-42243515b7c6",
+          "stage_id": "2ec53bbd-5c4d-449d-ae3f-413a86a71ebe",
+          "name": "3D views",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "b3dd9d89-c0b0-42f6-8e39-a01f89cf0e8a": {
+          "id": "b3dd9d89-c0b0-42f6-8e39-a01f89cf0e8a",
+          "stage_id": "2ec53bbd-5c4d-449d-ae3f-413a86a71ebe",
+          "name": "Physical model study",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "2101db65-4790-4e96-a8da-50fe68c63696": {
+          "id": "2101db65-4790-4e96-a8da-50fe68c63696",
+          "stage_id": "2ec53bbd-5c4d-449d-ae3f-413a86a71ebe",
+          "name": "Vaastu compliance check (final)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "75b66ab4-9040-4ae9-92ea-e4ddb0b5ece9": {
+          "id": "75b66ab4-9040-4ae9-92ea-e4ddb0b5ece9",
+          "stage_id": "2ec53bbd-5c4d-449d-ae3f-413a86a71ebe",
+          "name": "Daylight analysis (natural lighting study)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "7370b4f6-deb3-4790-8cf1-547f464d249f": {
+          "id": "7370b4f6-deb3-4790-8cf1-547f464d249f",
+          "stage_id": "2ec53bbd-5c4d-449d-ae3f-413a86a71ebe",
+          "name": "Circulation diagram (space usage)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "e91c367c-d707-4907-b116-7bde263ae954": {
+          "id": "e91c367c-d707-4907-b116-7bde263ae954",
+          "stage_id": "2ec53bbd-5c4d-449d-ae3f-413a86a71ebe",
+          "name": "Client Presentation – 2 (Prelim design presentation)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "c9fb3ba1-294e-440c-bc35-8c66eb6c82ee": {
+          "id": "c9fb3ba1-294e-440c-bc35-8c66eb6c82ee",
+          "stage_id": "2ec53bbd-5c4d-449d-ae3f-413a86a71ebe",
+          "name": "Revisions (by Nichekala)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "f612cd7c-d2a6-4bf8-a4cc-2e0ccf4e65a6": {
+          "id": "f612cd7c-d2a6-4bf8-a4cc-2e0ccf4e65a6",
+          "stage_id": "2ec53bbd-5c4d-449d-ae3f-413a86a71ebe",
+          "name": "Client Presentation – 3 (Prelim design presentation, updated)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "acccda86-7c1d-40ee-a606-e18e94752d0c": {
+          "id": "acccda86-7c1d-40ee-a606-e18e94752d0c",
+          "stage_id": "2ec53bbd-5c4d-449d-ae3f-413a86a71ebe",
+          "name": "Sign-off (Preliminary Stage closure by client)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "cb2ad757-4e35-405e-8651-07bdfd6d9190": {
+          "id": "cb2ad757-4e35-405e-8651-07bdfd6d9190",
+          "stage_id": "f3467352-0d57-4ab0-83ae-daaafa1b4dbf",
+          "name": "Send preliminary plan for building permission approval (Nichekala + Client + Approval authority)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "55641e95-ac90-46b9-9cbf-4c20e6e6cade": {
+          "id": "55641e95-ac90-46b9-9cbf-4c20e6e6cade",
+          "stage_id": "f3467352-0d57-4ab0-83ae-daaafa1b4dbf",
+          "name": "Soil test (at site, client responsibility)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "0982dc18-2862-4e69-af6e-6f70aa59e1ab": {
+          "id": "0982dc18-2862-4e69-af6e-6f70aa59e1ab",
+          "stage_id": "f3467352-0d57-4ab0-83ae-daaafa1b4dbf",
+          "name": "Initial structural drawings (Nichekala + Structural consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "8cf7b899-287b-4ac2-8ed3-759778690361": {
+          "id": "8cf7b899-287b-4ac2-8ed3-759778690361",
+          "stage_id": "f3467352-0d57-4ab0-83ae-daaafa1b4dbf",
+          "name": "Initial MEP drawings (Nichekala + MEP consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "5ca12e13-2f05-42e5-8bdd-e4de072d1f98": {
+          "id": "5ca12e13-2f05-42e5-8bdd-e4de072d1f98",
+          "stage_id": "f3467352-0d57-4ab0-83ae-daaafa1b4dbf",
+          "name": "Initial BOQ discussion (Nichekala + BOQ consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "baef67e3-7ac6-40d8-b378-d612a9a5d8ea": {
+          "id": "baef67e3-7ac6-40d8-b378-d612a9a5d8ea",
+          "stage_id": "f3467352-0d57-4ab0-83ae-daaafa1b4dbf",
+          "name": "Preparation of drawing list (Nichekala)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "c80a6b65-5fa6-4ec2-98b7-541f29696b9e": {
+          "id": "c80a6b65-5fa6-4ec2-98b7-541f29696b9e",
+          "stage_id": "ce04d1a1-a37b-4d6a-9a55-c30a30413fd7",
+          "name": "Architectural working drawings – Set 1",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "e6065b18-0827-4aeb-a37a-a6324233ff1e": {
+          "id": "e6065b18-0827-4aeb-a37a-a6324233ff1e",
+          "stage_id": "ce04d1a1-a37b-4d6a-9a55-c30a30413fd7",
+          "name": "Structural drawings (Structural consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "1ef29545-1e71-435b-ad7d-1374967d528e": {
+          "id": "1ef29545-1e71-435b-ad7d-1374967d528e",
+          "stage_id": "ce04d1a1-a37b-4d6a-9a55-c30a30413fd7",
+          "name": "Architectural working drawings – Set 2",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "0b456c34-790d-45ef-99f2-af744eda0d03": {
+          "id": "0b456c34-790d-45ef-99f2-af744eda0d03",
+          "stage_id": "ce04d1a1-a37b-4d6a-9a55-c30a30413fd7",
+          "name": "MEP drawings set (MEP consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "a5967920-e984-4f55-8619-07ce234029ec": {
+          "id": "a5967920-e984-4f55-8619-07ce234029ec",
+          "stage_id": "ce04d1a1-a37b-4d6a-9a55-c30a30413fd7",
+          "name": "Final Bill of Quantities",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "01b2548a-6b28-477d-ad45-3d393ee1c065": {
+          "id": "01b2548a-6b28-477d-ad45-3d393ee1c065",
+          "stage_id": "ce04d1a1-a37b-4d6a-9a55-c30a30413fd7",
+          "name": "Client Presentation – 4 (Drawings handover to contractor)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "31423140-2292-4b7f-8cce-62ad2e1376c9": {
+          "id": "31423140-2292-4b7f-8cce-62ad2e1376c9",
+          "stage_id": "ce04d1a1-a37b-4d6a-9a55-c30a30413fd7",
+          "name": "Interior 3D views (presentation)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "6b2cca26-d419-4e56-a59e-29e46788eb44": {
+          "id": "6b2cca26-d419-4e56-a59e-29e46788eb44",
+          "stage_id": "ce04d1a1-a37b-4d6a-9a55-c30a30413fd7",
+          "name": "Tile selection (with client)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "9d5dded5-e549-4463-b543-1c119078d7f4": {
+          "id": "9d5dded5-e549-4463-b543-1c119078d7f4",
+          "stage_id": "ce04d1a1-a37b-4d6a-9a55-c30a30413fd7",
+          "name": "Material finishes selection",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "631cb4dd-ba7c-4114-8f38-ed45c465b7fa": {
+          "id": "631cb4dd-ba7c-4114-8f38-ed45c465b7fa",
+          "stage_id": "ce04d1a1-a37b-4d6a-9a55-c30a30413fd7",
+          "name": "Architectural working drawings – Set 3",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "4770de29-3240-471b-a216-510e7dbcfcc6": {
+          "id": "4770de29-3240-471b-a216-510e7dbcfcc6",
+          "stage_id": "ce04d1a1-a37b-4d6a-9a55-c30a30413fd7",
+          "name": "Client Presentation – 5",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "792f624a-9ecf-482f-a49a-476217ce8d19": {
+          "id": "792f624a-9ecf-482f-a49a-476217ce8d19",
+          "stage_id": "ce04d1a1-a37b-4d6a-9a55-c30a30413fd7",
+          "name": "Revisions (by Nichekala)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "fca0c548-53fd-4389-8028-adef6472935f": {
+          "id": "fca0c548-53fd-4389-8028-adef6472935f",
+          "stage_id": "ce04d1a1-a37b-4d6a-9a55-c30a30413fd7",
+          "name": "Client Presentation – 6",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "f114b1d6-e9ca-46ba-974b-7552471fb35b": {
+          "id": "f114b1d6-e9ca-46ba-974b-7552471fb35b",
+          "stage_id": "0093eded-d8d1-4fec-9ec6-9987700515bf",
+          "name": "Cabinetry drawings",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "a83a5bcc-9aad-41e9-95c7-e64614716749": {
+          "id": "a83a5bcc-9aad-41e9-95c7-e64614716749",
+          "stage_id": "0093eded-d8d1-4fec-9ec6-9987700515bf",
+          "name": "False ceiling drawings",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "d8188b21-a3a6-48b5-93f6-8a2fa277a5b6": {
+          "id": "d8188b21-a3a6-48b5-93f6-8a2fa277a5b6",
+          "stage_id": "0093eded-d8d1-4fec-9ec6-9987700515bf",
+          "name": "Product/artefacts selection",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "50e5b38e-d303-476c-b95f-ae81cc2ac281": {
+          "id": "50e5b38e-d303-476c-b95f-ae81cc2ac281",
+          "stage_id": "0093eded-d8d1-4fec-9ec6-9987700515bf",
+          "name": "Furniture selection",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "b239f716-87dc-42da-8235-b3bbf66477da": {
+          "id": "b239f716-87dc-42da-8235-b3bbf66477da",
+          "stage_id": "0093eded-d8d1-4fec-9ec6-9987700515bf",
+          "name": "Lighting layout drawings",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "835dcbf7-243d-4285-9dac-083d30a9cbd2": {
+          "id": "835dcbf7-243d-4285-9dac-083d30a9cbd2",
+          "stage_id": "0093eded-d8d1-4fec-9ec6-9987700515bf",
+          "name": "Interior BOQ (final)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "5f693485-79f2-4616-91f2-953ad7875284": {
+          "id": "5f693485-79f2-4616-91f2-953ad7875284",
+          "stage_id": "0093eded-d8d1-4fec-9ec6-9987700515bf",
+          "name": "Client Presentation – 7 (Interior drawings handover to contractor)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "cb6acfe8-36f3-4da9-8602-3dde8ec805a3": {
+          "id": "cb6acfe8-36f3-4da9-8602-3dde8ec805a3",
+          "stage_id": "0093eded-d8d1-4fec-9ec6-9987700515bf",
+          "name": "Site inspections (timely, by Nichekala + contractor)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "cf26115b-dbb3-481d-88dd-c02a7beb2a2b": {
+          "id": "cf26115b-dbb3-481d-88dd-c02a7beb2a2b",
+          "stage_id": "1364297b-97d5-42ef-ad95-113ac394854d",
+          "name": "Project documentation (final set)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        },
+        "d76277c8-07d2-4330-89a5-7d2c48fa8193": {
+          "id": "d76277c8-07d2-4330-89a5-7d2c48fa8193",
+          "stage_id": "1364297b-97d5-42ef-ad95-113ac394854d",
+          "name": "Project booklet handover (to client)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:08"
+        }
+      },
+      "invoices": []
+    },
+    "97056531-6068-4253-87fd-3f3fbd0ee9de": {
+      "id": "97056531-6068-4253-87fd-3f3fbd0ee9de",
+      "name": "Anna Nagar Pocket Home",
+      "code": "ANP-001",
+      "created_by": "cofounder@nichekala.com",
+      "created_at": "2025-09-04 02:37",
+      "stages": {
+        "4f5975d3-d885-414b-be78-076ba619fa4f": {
+          "id": "4f5975d3-d885-414b-be78-076ba619fa4f",
+          "name": "Kickoff",
+          "created_at": "2025-09-04 02:37",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "e8c3bd90-10a1-4b47-a4a5-bffc5f8cc840": {
+          "id": "e8c3bd90-10a1-4b47-a4a5-bffc5f8cc840",
+          "name": "Concept Stage",
+          "created_at": "2025-09-04 02:37",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "e6cf0b3a-a8a3-4d1f-95c0-50b605acfa61": {
+          "id": "e6cf0b3a-a8a3-4d1f-95c0-50b605acfa61",
+          "name": "Approval Stage",
+          "created_at": "2025-09-04 02:37",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "afd636d7-5c7c-4dfc-ad8f-403c19768bc6": {
+          "id": "afd636d7-5c7c-4dfc-ad8f-403c19768bc6",
+          "name": "Construction Stage (Working Drawings & Site Start)",
+          "created_at": "2025-09-04 02:37",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "f4dcaf33-a548-4078-b57c-17213791daa8": {
+          "id": "f4dcaf33-a548-4078-b57c-17213791daa8",
+          "name": "Interior Execution Stage",
+          "created_at": "2025-09-04 02:37",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "ec6bcdf7-54f3-4335-97c1-7e271efc24eb": {
+          "id": "ec6bcdf7-54f3-4335-97c1-7e271efc24eb",
+          "name": "Project Handover Stage",
+          "created_at": "2025-09-04 02:37",
+          "lead_email": "cofounder@nichekala.com"
+        }
+      },
+      "tasks": {
+        "f5a314a7-a692-4a80-ae32-21951e1cb7e7": {
+          "id": "f5a314a7-a692-4a80-ae32-21951e1cb7e7",
+          "stage_id": "4f5975d3-d885-414b-be78-076ba619fa4f",
+          "name": "Client meeting",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "2b7f13ec-08bb-4f29-8e6d-58aa45f6dd31": {
+          "id": "2b7f13ec-08bb-4f29-8e6d-58aa45f6dd31",
+          "stage_id": "4f5975d3-d885-414b-be78-076ba619fa4f",
+          "name": "Site visit (with client)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "cda01f3f-a572-46ad-9707-99510f01ee65": {
+          "id": "cda01f3f-a572-46ad-9707-99510f01ee65",
+          "stage_id": "4f5975d3-d885-414b-be78-076ba619fa4f",
+          "name": "Site survey (by surveyor, client to arrange)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "856cad4a-d1fe-4ce1-bfa2-90703ed90db2": {
+          "id": "856cad4a-d1fe-4ce1-bfa2-90703ed90db2",
+          "stage_id": "4f5975d3-d885-414b-be78-076ba619fa4f",
+          "name": "Client questionnaire",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "2215ae19-9dc3-4ea4-ad7d-6da3b44e87f8": {
+          "id": "2215ae19-9dc3-4ea4-ad7d-6da3b44e87f8",
+          "stage_id": "4f5975d3-d885-414b-be78-076ba619fa4f",
+          "name": "Client meeting",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "6aaec336-c1b4-41c2-b203-774143aa57fe": {
+          "id": "6aaec336-c1b4-41c2-b203-774143aa57fe",
+          "stage_id": "4f5975d3-d885-414b-be78-076ba619fa4f",
+          "name": "Finalizing project brief",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "d3b0a235-962b-47e1-95af-410ed91b3573": {
+          "id": "d3b0a235-962b-47e1-95af-410ed91b3573",
+          "stage_id": "4f5975d3-d885-414b-be78-076ba619fa4f",
+          "name": "Site analysis (contextual study)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "e1e3e214-e0fd-4c66-b57e-157a60768455": {
+          "id": "e1e3e214-e0fd-4c66-b57e-157a60768455",
+          "stage_id": "4f5975d3-d885-414b-be78-076ba619fa4f",
+          "name": "Vaastu zoning of plan",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "1f81cd9b-1f76-4a71-af48-32db5516f5dd": {
+          "id": "1f81cd9b-1f76-4a71-af48-32db5516f5dd",
+          "stage_id": "4f5975d3-d885-414b-be78-076ba619fa4f",
+          "name": "Spatial zoning (zoning for spaces)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "92a9d520-4b20-4614-b49e-6165ad6e7a64": {
+          "id": "92a9d520-4b20-4614-b49e-6165ad6e7a64",
+          "stage_id": "4f5975d3-d885-414b-be78-076ba619fa4f",
+          "name": "Mood board preparation (reference images)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "eccad271-dcf0-4166-859d-5c70c6b316e5": {
+          "id": "eccad271-dcf0-4166-859d-5c70c6b316e5",
+          "stage_id": "4f5975d3-d885-414b-be78-076ba619fa4f",
+          "name": "Conceptual 3D massing model",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "0ff56084-c5c9-499e-84dd-034777bca850": {
+          "id": "0ff56084-c5c9-499e-84dd-034777bca850",
+          "stage_id": "4f5975d3-d885-414b-be78-076ba619fa4f",
+          "name": "Client Presentation – 1 (Concept presentation)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "c3bd54a6-bb95-4668-93d7-47cbca58acd5": {
+          "id": "c3bd54a6-bb95-4668-93d7-47cbca58acd5",
+          "stage_id": "4f5975d3-d885-414b-be78-076ba619fa4f",
+          "name": "Sign-off (Concept Stage closure by client)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "8216ea55-9726-497f-8495-7efdfe242bb9": {
+          "id": "8216ea55-9726-497f-8495-7efdfe242bb9",
+          "stage_id": "e8c3bd90-10a1-4b47-a4a5-bffc5f8cc840",
+          "name": "Design iterations / brainstorming of ideas",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "64fb0079-54aa-477a-a4fd-b7bd272142d8": {
+          "id": "64fb0079-54aa-477a-a4fd-b7bd272142d8",
+          "stage_id": "e8c3bd90-10a1-4b47-a4a5-bffc5f8cc840",
+          "name": "Furniture layout",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "281749f8-cf3f-482a-b27d-27dc7fe39ce0": {
+          "id": "281749f8-cf3f-482a-b27d-27dc7fe39ce0",
+          "stage_id": "e8c3bd90-10a1-4b47-a4a5-bffc5f8cc840",
+          "name": "Floor plans",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "d914f38e-048c-46a4-825c-1e8c09621e32": {
+          "id": "d914f38e-048c-46a4-825c-1e8c09621e32",
+          "stage_id": "e8c3bd90-10a1-4b47-a4a5-bffc5f8cc840",
+          "name": "3D views",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "81cd069e-e00e-468f-be60-9c65b60d19ec": {
+          "id": "81cd069e-e00e-468f-be60-9c65b60d19ec",
+          "stage_id": "e8c3bd90-10a1-4b47-a4a5-bffc5f8cc840",
+          "name": "Physical model study",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "a7071482-c028-401a-b23f-b4be679981aa": {
+          "id": "a7071482-c028-401a-b23f-b4be679981aa",
+          "stage_id": "e8c3bd90-10a1-4b47-a4a5-bffc5f8cc840",
+          "name": "Vaastu compliance check (final)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "549dc30e-3194-418c-a79d-6c15d6b272e1": {
+          "id": "549dc30e-3194-418c-a79d-6c15d6b272e1",
+          "stage_id": "e8c3bd90-10a1-4b47-a4a5-bffc5f8cc840",
+          "name": "Daylight analysis (natural lighting study)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "44301606-40de-46a9-8508-d4985cfb50bb": {
+          "id": "44301606-40de-46a9-8508-d4985cfb50bb",
+          "stage_id": "e8c3bd90-10a1-4b47-a4a5-bffc5f8cc840",
+          "name": "Circulation diagram (space usage)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "dda1b502-fedd-4229-96e1-4ecaf8ebbe8e": {
+          "id": "dda1b502-fedd-4229-96e1-4ecaf8ebbe8e",
+          "stage_id": "e8c3bd90-10a1-4b47-a4a5-bffc5f8cc840",
+          "name": "Client Presentation – 2 (Prelim design presentation)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "b0fe4080-ed1d-4fbc-bf9f-c0017683abda": {
+          "id": "b0fe4080-ed1d-4fbc-bf9f-c0017683abda",
+          "stage_id": "e8c3bd90-10a1-4b47-a4a5-bffc5f8cc840",
+          "name": "Revisions (by Nichekala)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "a550699f-05a7-4ce0-a8b4-4557f34d0af8": {
+          "id": "a550699f-05a7-4ce0-a8b4-4557f34d0af8",
+          "stage_id": "e8c3bd90-10a1-4b47-a4a5-bffc5f8cc840",
+          "name": "Client Presentation – 3 (Prelim design presentation, updated)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "2322ac24-77cd-4c5a-9a64-c6825e6d2cd6": {
+          "id": "2322ac24-77cd-4c5a-9a64-c6825e6d2cd6",
+          "stage_id": "e8c3bd90-10a1-4b47-a4a5-bffc5f8cc840",
+          "name": "Sign-off (Preliminary Stage closure by client)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "5a17741c-0dec-4f99-86d1-b4e0db3f3e99": {
+          "id": "5a17741c-0dec-4f99-86d1-b4e0db3f3e99",
+          "stage_id": "e6cf0b3a-a8a3-4d1f-95c0-50b605acfa61",
+          "name": "Send preliminary plan for building permission approval (Nichekala + Client + Approval authority)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "4d675d4c-61ee-4dde-a5ce-842149bd8d9e": {
+          "id": "4d675d4c-61ee-4dde-a5ce-842149bd8d9e",
+          "stage_id": "e6cf0b3a-a8a3-4d1f-95c0-50b605acfa61",
+          "name": "Soil test (at site, client responsibility)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "5cda76ac-482e-41a1-9f02-ff97db808761": {
+          "id": "5cda76ac-482e-41a1-9f02-ff97db808761",
+          "stage_id": "e6cf0b3a-a8a3-4d1f-95c0-50b605acfa61",
+          "name": "Initial structural drawings (Nichekala + Structural consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "adddc247-9a0e-49ce-a730-dd40d411b1bb": {
+          "id": "adddc247-9a0e-49ce-a730-dd40d411b1bb",
+          "stage_id": "e6cf0b3a-a8a3-4d1f-95c0-50b605acfa61",
+          "name": "Initial MEP drawings (Nichekala + MEP consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "5ee101a9-565e-46de-ac54-7932b8072b6d": {
+          "id": "5ee101a9-565e-46de-ac54-7932b8072b6d",
+          "stage_id": "e6cf0b3a-a8a3-4d1f-95c0-50b605acfa61",
+          "name": "Initial BOQ discussion (Nichekala + BOQ consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "ea96f5ca-fcb0-475b-9296-2fd3a16a3e20": {
+          "id": "ea96f5ca-fcb0-475b-9296-2fd3a16a3e20",
+          "stage_id": "e6cf0b3a-a8a3-4d1f-95c0-50b605acfa61",
+          "name": "Preparation of drawing list (Nichekala)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "f2531517-2b7e-43d2-b184-828f79f02f5a": {
+          "id": "f2531517-2b7e-43d2-b184-828f79f02f5a",
+          "stage_id": "afd636d7-5c7c-4dfc-ad8f-403c19768bc6",
+          "name": "Architectural working drawings – Set 1",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "5db65cf9-33ac-4458-b094-c46dfee66b41": {
+          "id": "5db65cf9-33ac-4458-b094-c46dfee66b41",
+          "stage_id": "afd636d7-5c7c-4dfc-ad8f-403c19768bc6",
+          "name": "Structural drawings (Structural consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "775b332f-6809-4707-9007-03ece7da9afd": {
+          "id": "775b332f-6809-4707-9007-03ece7da9afd",
+          "stage_id": "afd636d7-5c7c-4dfc-ad8f-403c19768bc6",
+          "name": "Architectural working drawings – Set 2",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "3a640759-b19f-4744-a486-8fdc45af66a9": {
+          "id": "3a640759-b19f-4744-a486-8fdc45af66a9",
+          "stage_id": "afd636d7-5c7c-4dfc-ad8f-403c19768bc6",
+          "name": "MEP drawings set (MEP consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "2dac1470-9458-4957-b0ed-d7c87e2510cd": {
+          "id": "2dac1470-9458-4957-b0ed-d7c87e2510cd",
+          "stage_id": "afd636d7-5c7c-4dfc-ad8f-403c19768bc6",
+          "name": "Final Bill of Quantities",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "1aa1dffc-2f4e-479a-b681-267ea218b52a": {
+          "id": "1aa1dffc-2f4e-479a-b681-267ea218b52a",
+          "stage_id": "afd636d7-5c7c-4dfc-ad8f-403c19768bc6",
+          "name": "Client Presentation – 4 (Drawings handover to contractor)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "a433d516-1ed5-4d3d-8ddc-7b2fead464f7": {
+          "id": "a433d516-1ed5-4d3d-8ddc-7b2fead464f7",
+          "stage_id": "afd636d7-5c7c-4dfc-ad8f-403c19768bc6",
+          "name": "Interior 3D views (presentation)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "4a323673-2024-4273-aa30-cba34ad4f8ab": {
+          "id": "4a323673-2024-4273-aa30-cba34ad4f8ab",
+          "stage_id": "afd636d7-5c7c-4dfc-ad8f-403c19768bc6",
+          "name": "Tile selection (with client)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "7b76d943-35e1-47e9-b877-c3b977aa492b": {
+          "id": "7b76d943-35e1-47e9-b877-c3b977aa492b",
+          "stage_id": "afd636d7-5c7c-4dfc-ad8f-403c19768bc6",
+          "name": "Material finishes selection",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "62aa8633-6b13-4c69-9e6d-aecb4d4ac8a5": {
+          "id": "62aa8633-6b13-4c69-9e6d-aecb4d4ac8a5",
+          "stage_id": "afd636d7-5c7c-4dfc-ad8f-403c19768bc6",
+          "name": "Architectural working drawings – Set 3",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "0ffbe6bd-3a04-461e-bf4d-f59eaf732584": {
+          "id": "0ffbe6bd-3a04-461e-bf4d-f59eaf732584",
+          "stage_id": "afd636d7-5c7c-4dfc-ad8f-403c19768bc6",
+          "name": "Client Presentation – 5",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "d047cdd2-ae89-4af8-9c61-842219881f0c": {
+          "id": "d047cdd2-ae89-4af8-9c61-842219881f0c",
+          "stage_id": "afd636d7-5c7c-4dfc-ad8f-403c19768bc6",
+          "name": "Revisions (by Nichekala)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "bd4a2f90-ecfd-4266-8312-a1cfa8777a7f": {
+          "id": "bd4a2f90-ecfd-4266-8312-a1cfa8777a7f",
+          "stage_id": "afd636d7-5c7c-4dfc-ad8f-403c19768bc6",
+          "name": "Client Presentation – 6",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "4aa4ea31-a68c-4d55-b33f-55200bd7a270": {
+          "id": "4aa4ea31-a68c-4d55-b33f-55200bd7a270",
+          "stage_id": "f4dcaf33-a548-4078-b57c-17213791daa8",
+          "name": "Cabinetry drawings",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "e0f8d04d-7f3a-4b8d-a24d-b8e863d3323f": {
+          "id": "e0f8d04d-7f3a-4b8d-a24d-b8e863d3323f",
+          "stage_id": "f4dcaf33-a548-4078-b57c-17213791daa8",
+          "name": "False ceiling drawings",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "20efad22-9190-47f6-a2be-62face029019": {
+          "id": "20efad22-9190-47f6-a2be-62face029019",
+          "stage_id": "f4dcaf33-a548-4078-b57c-17213791daa8",
+          "name": "Product/artefacts selection",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "8dd6c936-f8ad-4397-a27d-084008f4b97e": {
+          "id": "8dd6c936-f8ad-4397-a27d-084008f4b97e",
+          "stage_id": "f4dcaf33-a548-4078-b57c-17213791daa8",
+          "name": "Furniture selection",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "2a5596e7-af28-4894-bafa-ec781a4865ae": {
+          "id": "2a5596e7-af28-4894-bafa-ec781a4865ae",
+          "stage_id": "f4dcaf33-a548-4078-b57c-17213791daa8",
+          "name": "Lighting layout drawings",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "b1c06f2d-513e-4067-8041-8d997fed4e85": {
+          "id": "b1c06f2d-513e-4067-8041-8d997fed4e85",
+          "stage_id": "f4dcaf33-a548-4078-b57c-17213791daa8",
+          "name": "Interior BOQ (final)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "b32f5236-defb-4cf9-abbe-5e06e37c8c95": {
+          "id": "b32f5236-defb-4cf9-abbe-5e06e37c8c95",
+          "stage_id": "f4dcaf33-a548-4078-b57c-17213791daa8",
+          "name": "Client Presentation – 7 (Interior drawings handover to contractor)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "50183f97-0efe-4e4e-93ec-72e430f8e8a8": {
+          "id": "50183f97-0efe-4e4e-93ec-72e430f8e8a8",
+          "stage_id": "f4dcaf33-a548-4078-b57c-17213791daa8",
+          "name": "Site inspections (timely, by Nichekala + contractor)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "3951e27e-668f-425f-a55c-49770d738485": {
+          "id": "3951e27e-668f-425f-a55c-49770d738485",
+          "stage_id": "ec6bcdf7-54f3-4335-97c1-7e271efc24eb",
+          "name": "Project documentation (final set)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        },
+        "4a9c2767-ebda-49bf-992c-eb4026bdf7cc": {
+          "id": "4a9c2767-ebda-49bf-992c-eb4026bdf7cc",
+          "stage_id": "ec6bcdf7-54f3-4335-97c1-7e271efc24eb",
+          "name": "Project booklet handover (to client)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:37"
+        }
+      },
+      "invoices": [
+        {
+          "id": "7452e34c-429e-447e-83a7-f48ba734c482",
+          "stage_id": "4f5975d3-d885-414b-be78-076ba619fa4f",
+          "amount": 200000,
+          "description": "",
+          "created_at": "2025-09-04 02:39",
+          "created_by": "cofounder@nichekala.com"
+        }
+      ]
+    },
+    "61902e6a-35f6-4dcc-a047-cab044912303": {
+      "id": "61902e6a-35f6-4dcc-a047-cab044912303",
+      "name": "Anna Nagar Pocket Home",
+      "code": "ANP-001",
+      "created_by": "cofounder@nichekala.com",
+      "created_at": "2025-09-04 02:43",
+      "stages": {
+        "c0761944-9276-4ffa-abf4-ce44e18eb2b1": {
+          "id": "c0761944-9276-4ffa-abf4-ce44e18eb2b1",
+          "name": "Kickoff",
+          "created_at": "2025-09-04 02:43",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "c8015c0d-6646-4991-8823-63dc05b16e70": {
+          "id": "c8015c0d-6646-4991-8823-63dc05b16e70",
+          "name": "Concept Stage",
+          "created_at": "2025-09-04 02:43",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "588e8127-a048-4a19-989f-fce048a88d2a": {
+          "id": "588e8127-a048-4a19-989f-fce048a88d2a",
+          "name": "Approval Stage",
+          "created_at": "2025-09-04 02:43",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "df07fb37-f73a-41b8-899f-f343335a7aa9": {
+          "id": "df07fb37-f73a-41b8-899f-f343335a7aa9",
+          "name": "Construction Stage (Working Drawings & Site Start)",
+          "created_at": "2025-09-04 02:43",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "b67604c1-41d7-4e86-979e-332b7a93e27a": {
+          "id": "b67604c1-41d7-4e86-979e-332b7a93e27a",
+          "name": "Interior Execution Stage",
+          "created_at": "2025-09-04 02:43",
+          "lead_email": "cofounder@nichekala.com"
+        },
+        "10e5949f-0918-47a7-9e08-c7382aca116e": {
+          "id": "10e5949f-0918-47a7-9e08-c7382aca116e",
+          "name": "Project Handover Stage",
+          "created_at": "2025-09-04 02:43",
+          "lead_email": "cofounder@nichekala.com"
+        }
+      },
+      "tasks": {
+        "ef1925e0-6b4e-48ba-8909-9d1b11ebbada": {
+          "id": "ef1925e0-6b4e-48ba-8909-9d1b11ebbada",
+          "stage_id": "c0761944-9276-4ffa-abf4-ce44e18eb2b1",
+          "name": "Client meeting",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "5172e246-0a13-42b3-b4a3-4555ab3e31ec": {
+          "id": "5172e246-0a13-42b3-b4a3-4555ab3e31ec",
+          "stage_id": "c0761944-9276-4ffa-abf4-ce44e18eb2b1",
+          "name": "Site visit (with client)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "1b9b4ce4-8450-4c64-9725-d343158d8618": {
+          "id": "1b9b4ce4-8450-4c64-9725-d343158d8618",
+          "stage_id": "c0761944-9276-4ffa-abf4-ce44e18eb2b1",
+          "name": "Site survey (by surveyor, client to arrange)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "f143f267-0cfb-48a0-acca-65aa6f848a81": {
+          "id": "f143f267-0cfb-48a0-acca-65aa6f848a81",
+          "stage_id": "c0761944-9276-4ffa-abf4-ce44e18eb2b1",
+          "name": "Client questionnaire",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "5a62fd77-b7e8-4643-aabe-da8bdc5ac8ee": {
+          "id": "5a62fd77-b7e8-4643-aabe-da8bdc5ac8ee",
+          "stage_id": "c0761944-9276-4ffa-abf4-ce44e18eb2b1",
+          "name": "Client meeting",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "47ced44c-d5fd-4b44-a8a8-fcf4d4c520ca": {
+          "id": "47ced44c-d5fd-4b44-a8a8-fcf4d4c520ca",
+          "stage_id": "c0761944-9276-4ffa-abf4-ce44e18eb2b1",
+          "name": "Finalizing project brief",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "4b2daacf-0db8-4a7c-b4fe-5b89e3128f2a": {
+          "id": "4b2daacf-0db8-4a7c-b4fe-5b89e3128f2a",
+          "stage_id": "c0761944-9276-4ffa-abf4-ce44e18eb2b1",
+          "name": "Site analysis (contextual study)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "002c21bc-d127-4069-8b90-16347c63074a": {
+          "id": "002c21bc-d127-4069-8b90-16347c63074a",
+          "stage_id": "c0761944-9276-4ffa-abf4-ce44e18eb2b1",
+          "name": "Vaastu zoning of plan",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "d456bf15-9b58-4a5c-bfed-c5c605268970": {
+          "id": "d456bf15-9b58-4a5c-bfed-c5c605268970",
+          "stage_id": "c0761944-9276-4ffa-abf4-ce44e18eb2b1",
+          "name": "Spatial zoning (zoning for spaces)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "826aa3b5-b3c8-4254-a63a-32b0d5009c1e": {
+          "id": "826aa3b5-b3c8-4254-a63a-32b0d5009c1e",
+          "stage_id": "c0761944-9276-4ffa-abf4-ce44e18eb2b1",
+          "name": "Mood board preparation (reference images)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "42c8d756-4f6c-4a3e-9f08-cf330326beb6": {
+          "id": "42c8d756-4f6c-4a3e-9f08-cf330326beb6",
+          "stage_id": "c0761944-9276-4ffa-abf4-ce44e18eb2b1",
+          "name": "Conceptual 3D massing model",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "951ffac7-fd28-4ed6-b1b1-b845290306c0": {
+          "id": "951ffac7-fd28-4ed6-b1b1-b845290306c0",
+          "stage_id": "c0761944-9276-4ffa-abf4-ce44e18eb2b1",
+          "name": "Client Presentation – 1 (Concept presentation)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "f1539382-0a86-49d9-9ad8-266d288b1d2a": {
+          "id": "f1539382-0a86-49d9-9ad8-266d288b1d2a",
+          "stage_id": "c0761944-9276-4ffa-abf4-ce44e18eb2b1",
+          "name": "Sign-off (Concept Stage closure by client)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "c045eb96-07f5-4ebc-8130-20a59b6254b9": {
+          "id": "c045eb96-07f5-4ebc-8130-20a59b6254b9",
+          "stage_id": "c8015c0d-6646-4991-8823-63dc05b16e70",
+          "name": "Design iterations / brainstorming of ideas",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "03bdae74-55d8-4d2d-8ed8-031d06c13703": {
+          "id": "03bdae74-55d8-4d2d-8ed8-031d06c13703",
+          "stage_id": "c8015c0d-6646-4991-8823-63dc05b16e70",
+          "name": "Furniture layout",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "7b2139bb-57e2-4e02-9b31-6feb2f9c06ca": {
+          "id": "7b2139bb-57e2-4e02-9b31-6feb2f9c06ca",
+          "stage_id": "c8015c0d-6646-4991-8823-63dc05b16e70",
+          "name": "Floor plans",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "f87e6f4e-c97a-4726-8f9a-1e4c2178b535": {
+          "id": "f87e6f4e-c97a-4726-8f9a-1e4c2178b535",
+          "stage_id": "c8015c0d-6646-4991-8823-63dc05b16e70",
+          "name": "3D views",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "21731266-b900-4341-9dce-25b0d14c2da4": {
+          "id": "21731266-b900-4341-9dce-25b0d14c2da4",
+          "stage_id": "c8015c0d-6646-4991-8823-63dc05b16e70",
+          "name": "Physical model study",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "c33aaeca-cca0-4a60-8b8b-30574daa3fcd": {
+          "id": "c33aaeca-cca0-4a60-8b8b-30574daa3fcd",
+          "stage_id": "c8015c0d-6646-4991-8823-63dc05b16e70",
+          "name": "Vaastu compliance check (final)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "565fbd8d-34c3-4f64-a095-e64e14aa3910": {
+          "id": "565fbd8d-34c3-4f64-a095-e64e14aa3910",
+          "stage_id": "c8015c0d-6646-4991-8823-63dc05b16e70",
+          "name": "Daylight analysis (natural lighting study)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "150e5b98-9c70-4398-a5b1-999604478172": {
+          "id": "150e5b98-9c70-4398-a5b1-999604478172",
+          "stage_id": "c8015c0d-6646-4991-8823-63dc05b16e70",
+          "name": "Circulation diagram (space usage)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "f33cfa69-0096-47d6-b396-da26b4926a66": {
+          "id": "f33cfa69-0096-47d6-b396-da26b4926a66",
+          "stage_id": "c8015c0d-6646-4991-8823-63dc05b16e70",
+          "name": "Client Presentation – 2 (Prelim design presentation)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "58ffef43-b22f-4f18-8d3f-cfc4fe16bd31": {
+          "id": "58ffef43-b22f-4f18-8d3f-cfc4fe16bd31",
+          "stage_id": "c8015c0d-6646-4991-8823-63dc05b16e70",
+          "name": "Revisions (by Nichekala)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "3891e3ae-074c-4dc1-a320-f15001804d43": {
+          "id": "3891e3ae-074c-4dc1-a320-f15001804d43",
+          "stage_id": "c8015c0d-6646-4991-8823-63dc05b16e70",
+          "name": "Client Presentation – 3 (Prelim design presentation, updated)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "e0542235-f9a9-41e1-80d8-1fc9b07f8f86": {
+          "id": "e0542235-f9a9-41e1-80d8-1fc9b07f8f86",
+          "stage_id": "c8015c0d-6646-4991-8823-63dc05b16e70",
+          "name": "Sign-off (Preliminary Stage closure by client)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "38e655d6-e268-4832-a2ba-ee4907a227b8": {
+          "id": "38e655d6-e268-4832-a2ba-ee4907a227b8",
+          "stage_id": "588e8127-a048-4a19-989f-fce048a88d2a",
+          "name": "Send preliminary plan for building permission approval (Nichekala + Client + Approval authority)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "72e02534-d164-47c6-987c-45be01cfa3a3": {
+          "id": "72e02534-d164-47c6-987c-45be01cfa3a3",
+          "stage_id": "588e8127-a048-4a19-989f-fce048a88d2a",
+          "name": "Soil test (at site, client responsibility)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "8a324d22-9ecd-4482-95d2-69fef2c5fc78": {
+          "id": "8a324d22-9ecd-4482-95d2-69fef2c5fc78",
+          "stage_id": "588e8127-a048-4a19-989f-fce048a88d2a",
+          "name": "Initial structural drawings (Nichekala + Structural consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "a1dd67c1-7b32-4bdb-82e8-64a62b3c9253": {
+          "id": "a1dd67c1-7b32-4bdb-82e8-64a62b3c9253",
+          "stage_id": "588e8127-a048-4a19-989f-fce048a88d2a",
+          "name": "Initial MEP drawings (Nichekala + MEP consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "b1ffa575-b8b6-458d-8d27-3d6732fca4a5": {
+          "id": "b1ffa575-b8b6-458d-8d27-3d6732fca4a5",
+          "stage_id": "588e8127-a048-4a19-989f-fce048a88d2a",
+          "name": "Initial BOQ discussion (Nichekala + BOQ consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "d5768283-99a1-4eaf-883f-ca7c2335555f": {
+          "id": "d5768283-99a1-4eaf-883f-ca7c2335555f",
+          "stage_id": "588e8127-a048-4a19-989f-fce048a88d2a",
+          "name": "Preparation of drawing list (Nichekala)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "61232691-b06c-456b-83cd-cc16c4da307f": {
+          "id": "61232691-b06c-456b-83cd-cc16c4da307f",
+          "stage_id": "df07fb37-f73a-41b8-899f-f343335a7aa9",
+          "name": "Architectural working drawings – Set 1",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "0aaf4417-b42a-4a97-844d-0c39e659f09c": {
+          "id": "0aaf4417-b42a-4a97-844d-0c39e659f09c",
+          "stage_id": "df07fb37-f73a-41b8-899f-f343335a7aa9",
+          "name": "Structural drawings (Structural consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "8e519424-2f3d-4ac1-ad35-fe1bea2de6ae": {
+          "id": "8e519424-2f3d-4ac1-ad35-fe1bea2de6ae",
+          "stage_id": "df07fb37-f73a-41b8-899f-f343335a7aa9",
+          "name": "Architectural working drawings – Set 2",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "6b0ff1ac-9fd6-4f88-b605-fd03812c97e7": {
+          "id": "6b0ff1ac-9fd6-4f88-b605-fd03812c97e7",
+          "stage_id": "df07fb37-f73a-41b8-899f-f343335a7aa9",
+          "name": "MEP drawings set (MEP consultant)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "4eb44db9-1fc7-4747-a963-4a657a30403d": {
+          "id": "4eb44db9-1fc7-4747-a963-4a657a30403d",
+          "stage_id": "df07fb37-f73a-41b8-899f-f343335a7aa9",
+          "name": "Final Bill of Quantities",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "094c1439-a1f3-4296-8016-51ee41e06c24": {
+          "id": "094c1439-a1f3-4296-8016-51ee41e06c24",
+          "stage_id": "df07fb37-f73a-41b8-899f-f343335a7aa9",
+          "name": "Client Presentation – 4 (Drawings handover to contractor)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "f60ede37-d26d-4d00-af5f-3e959ce68aa3": {
+          "id": "f60ede37-d26d-4d00-af5f-3e959ce68aa3",
+          "stage_id": "df07fb37-f73a-41b8-899f-f343335a7aa9",
+          "name": "Interior 3D views (presentation)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "a10dbead-b436-48b1-a40a-ee4d799c1ce0": {
+          "id": "a10dbead-b436-48b1-a40a-ee4d799c1ce0",
+          "stage_id": "df07fb37-f73a-41b8-899f-f343335a7aa9",
+          "name": "Tile selection (with client)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "a8a36a8b-a3c5-428d-af80-6b030c714571": {
+          "id": "a8a36a8b-a3c5-428d-af80-6b030c714571",
+          "stage_id": "df07fb37-f73a-41b8-899f-f343335a7aa9",
+          "name": "Material finishes selection",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "88a00433-1d91-422a-ab42-b329340096d9": {
+          "id": "88a00433-1d91-422a-ab42-b329340096d9",
+          "stage_id": "df07fb37-f73a-41b8-899f-f343335a7aa9",
+          "name": "Architectural working drawings – Set 3",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "577a4e35-81a3-4b8d-87ca-e63341d4f814": {
+          "id": "577a4e35-81a3-4b8d-87ca-e63341d4f814",
+          "stage_id": "df07fb37-f73a-41b8-899f-f343335a7aa9",
+          "name": "Client Presentation – 5",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "9f7c6916-8b5c-41c1-b932-6c364debeb49": {
+          "id": "9f7c6916-8b5c-41c1-b932-6c364debeb49",
+          "stage_id": "df07fb37-f73a-41b8-899f-f343335a7aa9",
+          "name": "Revisions (by Nichekala)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "d2a953e9-43ee-441f-a265-cf196652160e": {
+          "id": "d2a953e9-43ee-441f-a265-cf196652160e",
+          "stage_id": "df07fb37-f73a-41b8-899f-f343335a7aa9",
+          "name": "Client Presentation – 6",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "ffcd83d9-ba6d-4e99-92ee-9f7e4e6bee56": {
+          "id": "ffcd83d9-ba6d-4e99-92ee-9f7e4e6bee56",
+          "stage_id": "b67604c1-41d7-4e86-979e-332b7a93e27a",
+          "name": "Cabinetry drawings",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "e09381ac-db63-4419-a78e-ed14df0946c8": {
+          "id": "e09381ac-db63-4419-a78e-ed14df0946c8",
+          "stage_id": "b67604c1-41d7-4e86-979e-332b7a93e27a",
+          "name": "False ceiling drawings",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "b76d8834-faab-45b2-a68e-b69803698683": {
+          "id": "b76d8834-faab-45b2-a68e-b69803698683",
+          "stage_id": "b67604c1-41d7-4e86-979e-332b7a93e27a",
+          "name": "Product/artefacts selection",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "474c01fc-5c1d-4bba-86b3-ef1c9700f69e": {
+          "id": "474c01fc-5c1d-4bba-86b3-ef1c9700f69e",
+          "stage_id": "b67604c1-41d7-4e86-979e-332b7a93e27a",
+          "name": "Furniture selection",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "571e6e57-6c8f-4835-86b7-89a06b642d6a": {
+          "id": "571e6e57-6c8f-4835-86b7-89a06b642d6a",
+          "stage_id": "b67604c1-41d7-4e86-979e-332b7a93e27a",
+          "name": "Lighting layout drawings",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "0c56dbba-af8f-486a-8318-b64470161494": {
+          "id": "0c56dbba-af8f-486a-8318-b64470161494",
+          "stage_id": "b67604c1-41d7-4e86-979e-332b7a93e27a",
+          "name": "Interior BOQ (final)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "bcb12343-5623-4508-9857-1f5d34691345": {
+          "id": "bcb12343-5623-4508-9857-1f5d34691345",
+          "stage_id": "b67604c1-41d7-4e86-979e-332b7a93e27a",
+          "name": "Client Presentation – 7 (Interior drawings handover to contractor)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "4e3eb684-027c-4199-909f-1f857073827a": {
+          "id": "4e3eb684-027c-4199-909f-1f857073827a",
+          "stage_id": "b67604c1-41d7-4e86-979e-332b7a93e27a",
+          "name": "Site inspections (timely, by Nichekala + contractor)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "9f22cd2e-3e5e-4c10-83f5-53d455b82733": {
+          "id": "9f22cd2e-3e5e-4c10-83f5-53d455b82733",
+          "stage_id": "10e5949f-0918-47a7-9e08-c7382aca116e",
+          "name": "Project documentation (final set)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        },
+        "d015de65-effb-45db-8fab-ba0c5b455b03": {
+          "id": "d015de65-effb-45db-8fab-ba0c5b455b03",
+          "stage_id": "10e5949f-0918-47a7-9e08-c7382aca116e",
+          "name": "Project booklet handover (to client)",
+          "status": "pending",
+          "created_at": "2025-09-04 02:43"
+        }
+      },
+      "invoices": [
+        {
+          "id": "a677ac73-f548-4ff6-8793-fb4c387e156e",
+          "stage_id": "10e5949f-0918-47a7-9e08-c7382aca116e",
+          "amount": 200000,
+          "description": "",
+          "created_at": "2025-09-04 02:45",
+          "created_by": "cofounder@nichekala.com"
+        }
+      ]
+    }
+  }
+}
